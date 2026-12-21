@@ -21,7 +21,7 @@
     }
     @keyframes cursorBlink {
       0%, 49% { opacity: 1; }
-      50%, 100% { opacity: 0.15; }
+      50%, 100% { opacity: 0; }
     }
     .line-h { stroke-dasharray: 900; stroke-dashoffset: 900; animation: drawH 0.85s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
     .line-v { stroke-dasharray: 400; stroke-dashoffset: 400; animation: drawV 0.75s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
@@ -34,7 +34,7 @@
     .f4 { animation-delay: 0.42s; }
     .f5 { animation-delay: 0.52s; }
     .pulse { animation: goldPulse 3s ease-in-out infinite; }
-    .blink { animation: cursorBlink 1.3s ease-in-out infinite; }
+    .blink { animation: cursorBlink 1.05s step-end infinite; }
   </style>
 
   <!-- Outer frame (sdourado.com.br dark palette) -->
@@ -54,8 +54,9 @@
     <rect x="40" y="34" width="10" height="10" rx="1.5" fill="#f5c518" class="pulse"/>
     <text x="60" y="43" class="mono" font-size="12" letter-spacing="1.4" fill="#a3a3a3">@DOURADOCTRL</text>
 
-    <text x="40" y="118" class="sans" font-size="40" font-weight="800" letter-spacing="-1.4" fill="#ffffff">SAMUEL</text>
-    <text x="40" y="162" class="sans" font-size="40" font-weight="800" letter-spacing="-1.4" fill="none" stroke="#ffffff" stroke-width="1.4">DOURADO<tspan dx="3" fill="#f5c518" stroke="none" font-weight="400" class="blink">|</tspan></text>
+    <text x="40" y="118" class="sans" font-size="38" font-weight="800" letter-spacing="-1.2" fill="#ffffff">SAMUEL</text>
+    <text x="40" y="160" class="sans" font-size="38" font-weight="800" letter-spacing="-1.2" fill="none" stroke="#ffffff" stroke-width="1.4">DOURADO</text>
+    <rect x="246" y="131" width="3.5" height="31" rx="1" fill="#f5c518" class="blink"/>
 
     <text x="40" y="236" class="sans" font-size="14" fill="#a3a3a3">Full-Stack · Automação</text>
     <text x="40" y="258" class="sans" font-size="14" fill="#a3a3a3">APIs · DevSecOps</text>
