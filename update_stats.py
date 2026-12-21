@@ -325,23 +325,16 @@ def svg_overwrite(filename, commit_data, commit_year, commit_data_1year, star_da
     """
     tree = etree.parse(filename)
     root = tree.getroot()
-    justify_format(root, 'commit_data', commit_data, 16)
-    justify_format(root, 'commit_year', commit_year, 0)
-    justify_format(root, 'commit_data_1year', commit_data_1year, 11)
-    justify_format(root, 'repo_data', repo_data, 4)
+    justify_format(root, 'commit_data', commit_data)
+    justify_format(root, 'commit_year', commit_year)
+    justify_format(root, 'year_badge', commit_year)
+    justify_format(root, 'commit_data_1year', commit_data_1year)
+    justify_format(root, 'repo_data', repo_data)
     justify_format(root, 'contrib_data', contrib_data)
-    justify_format(root, 'loc_data', loc_data[2], 1)
+    justify_format(root, 'loc_data', loc_data[2])
     justify_format(root, 'loc_add', loc_data[0])
-    justify_format(root, 'loc_del', loc_data[1], 1)
-    
-    # Update personal info
-    justify_format(root, 'name_data', "Samuel Gomes Dourado", 23)
-    justify_format(root, 'age_data', f"{current_age} years", 22)
-    justify_format(root, 'focus_data', FOCUS, 23)
-    justify_format(root, 'email_data', EMAIL, 22)
-    justify_format(root, 'linkedin_data', LINKEDIN, 19)
-    justify_format(root, 'instagram_data', INSTAGRAM, 18)
-    
+    justify_format(root, 'loc_del', loc_data[1])
+
     tree.write(filename, encoding='utf-8', xml_declaration=True)
 
 
@@ -433,7 +426,14 @@ if __name__ == '__main__':
 
     for index in range(len(total_loc)-1): total_loc[index] = '{:,}'.format(total_loc[index])
 
-    svg_overwrite('dark_mode.svg', commit_data, str(current_year), commit_data_1year, star_data, repo_data, contrib_data, follower_data, total_loc[:-1])
-    svg_overwrite('light_mode.svg', commit_data, str(current_year), commit_data_1year, star_data, repo_data, contrib_data, follower_data, total_loc[:-1])
+    svg_targets = [
+        'dark_mode.svg',
+        'light_mode.svg',
+        'variants/minimal/dark_mode.svg',
+        'variants/minimal/light_mode.svg',
+    ]
+    for svg_file in svg_targets:
+        if os.path.exists(svg_file):
+            svg_overwrite(svg_file, commit_data, str(current_year), commit_data_1year, star_data, repo_data, contrib_data, follower_data, total_loc[:-1])
 
     print('Successfully fetched and generated updated SVGs.')

@@ -1,61 +1,109 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" font-family="ConsolasFallback,Consolas,monospace" width="1100px" height="470px" font-size="16px" viewBox="0 0 1100 470">
-<style>
-@font-face {
-src: local('Consolas'), local('Consolas Bold');
-font-family: 'ConsolasFallback';
-font-display: swap;
--webkit-size-adjust: 109%;
-size-adjust: 109%;
-}
-.key {fill: #953800;}
-.value {fill: #0a3069;}
-.addColor {fill: #1a7f37;}
-.delColor {fill: #cf222e;}
-.cc {fill: #c2cfde;}
-text, tspan {white-space: pre;}
-</style>
-<rect width="100%" height="100%" fill="#f6f8fa" rx="15"/>
-<text x="200" y="60" fill="#1793D1" class="ascii" text-anchor="middle">
-<tspan x="200" y="60"> </tspan>
-<tspan x="200" y="80"> </tspan>
-<tspan x="200" y="100">                -@                </tspan>
-<tspan x="200" y="120">               .##@               </tspan>
-<tspan x="200" y="140">              .####@              </tspan>
-<tspan x="200" y="160">              @#####@             </tspan>
-<tspan x="200" y="180">            . *######@            </tspan>
-<tspan x="200" y="200">           .##@o@#####@           </tspan>
-<tspan x="200" y="220">          /############@          </tspan>
-<tspan x="200" y="240">         /##############@         </tspan>
-<tspan x="200" y="260">        @######@**%######@        </tspan>
-<tspan x="200" y="280">       @######`     %#####o       </tspan>
-<tspan x="200" y="300">      @######@       ######%      </tspan>
-<tspan x="200" y="320">    -@#######h       ######@.`    </tspan>
-<tspan x="200" y="340">   /#####h**``       `**%@####@   </tspan>
-<tspan x="200" y="360">  @H@*`                   `*%#@   </tspan>
-<tspan x="200" y="380"> *`                             `* </tspan>
-</text>
-<text x="390" y="50" fill="#24292f">
-<tspan x="390" y="50">dourado@ctrl</tspan> ————————————————————————————————————————————————————————————
-<tspan x="390" y="70" class="cc">. </tspan><tspan class="key">Nome</tspan>:<tspan class="cc" id="name_dots"> ............................................ </tspan><tspan class="value" id="name_data">Samuel Gomes Dourado</tspan>
-<tspan x="390" y="90" class="cc">. </tspan><tspan class="key">Idade</tspan>:<tspan class="cc" id="age_dots"> ....................................................... </tspan><tspan class="value" id="age_data">22 years</tspan>
-<tspan x="390" y="110" class="cc">. </tspan><tspan class="key">Foco</tspan>:<tspan class="cc" id="focus_dots">.......................... </tspan><tspan class="value" id="focus_data">Full-Stack, Automação, APIs &amp;amp; DevSecOps</tspan>
-<tspan x="390" y="130" class="cc">. </tspan>
-<tspan x="390" y="150">- Skills</tspan> ————————————————————————————————————————————————————————————————
-<tspan x="390" y="170" class="cc">. </tspan><tspan class="key">Backend</tspan>:<tspan class="cc">.. </tspan><tspan class="value">PHP(Laravel, CodeIgniter), Python(Django), Java(Spring Boot)</tspan>
-<tspan x="390" y="190" class="cc">. </tspan><tspan class="key">Frontend</tspan>:<tspan class="cc"> ................. </tspan><tspan class="value">TypeScript, React, Next.Js, Angular, Vue.Js</tspan>
-<tspan x="390" y="210" class="cc">. </tspan><tspan class="key">Database</tspan>:<tspan class="cc"> .................................. </tspan><tspan class="value">MySQL, PostgreSQL, MongoDB</tspan>
-<tspan x="390" y="230" class="cc">. </tspan><tspan class="key">DevOps</tspan>:<tspan class="cc"> .............. </tspan><tspan class="value">Linux, Nginx, Caddy, Traefik, Docker, Kubernetes</tspan>
-<tspan x="390" y="250" class="cc">. </tspan>
-<tspan x="390" y="270">- Contact</tspan> ———————————————————————————————————————————————————————————————
-<tspan x="390" y="290" class="cc">. </tspan><tspan class="key">Email</tspan>:<tspan class="cc" id="email_dots"> .................................... </tspan><tspan class="value" id="email_data">samueldourado.dev@proton.me</tspan>
-<tspan x="390" y="310" class="cc">. </tspan><tspan class="key">LinkedIn</tspan>:<tspan class="cc" id="linkedin_dots"> ........................................ </tspan><tspan class="value" id="linkedin_data">samuel-gomes-dourado</tspan>
-<tspan x="390" y="330" class="cc">. </tspan><tspan class="key">Instagram</tspan>:<tspan class="cc" id="instagram_dots"> ................................................ </tspan><tspan class="value" id="instagram_data">@dourado.ti</tspan>
-<tspan x="390" y="350" class="cc">. </tspan>
-<tspan x="390" y="370">- GitHub Stats</tspan> ——————————————————————————————————————————————————————————
-<tspan x="390" y="390" class="cc">. </tspan><tspan class="key">Repos</tspan>:<tspan class="cc" id="repo_data_dots">. </tspan><tspan class="value" id="repo_data">36</tspan> {<tspan class="key">Contributed</tspan>: <tspan class="value" id="contrib_data">37</tspan>}
-<tspan x="390" y="410" class="cc">. </tspan><tspan class="key">Total Commits</tspan>:<tspan class="cc" id="commit_data_dots"> .......... </tspan><tspan class="value" id="commit_data">11,266</tspan>
-<tspan x="390" y="430" class="cc">. </tspan><tspan class="key"><tspan id="commit_year">2026</tspan> Commits</tspan>:<tspan class="cc" id="commit_data_1year_dots"> ...... </tspan><tspan class="value" id="commit_data_1year">8,723</tspan>
-<tspan x="390" y="450" class="cc">. </tspan><tspan class="key">Lines of Code on GitHub</tspan>:<tspan class="cc" id="loc_data_dots"></tspan><tspan class="value" id="loc_data">2,408,978</tspan> (<tspan class="addColor" id="loc_add">2,825,979</tspan><tspan class="addColor">++</tspan>, <tspan id="loc_del_dots"></tspan><tspan class="delColor" id="loc_del">417,001</tspan><tspan class="delColor">--</tspan>)
-</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="396" viewBox="0 0 900 396" role="img" aria-label="DouradoCtrl Swiss Grid">
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    @keyframes drawH {
+      from { stroke-dashoffset: 900; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes drawV {
+      from { stroke-dashoffset: 400; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes goldPulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    .line-h { stroke-dasharray: 900; stroke-dashoffset: 900; animation: drawH 0.85s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+    .line-v { stroke-dasharray: 400; stroke-dashoffset: 400; animation: drawV 0.75s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+    .d1 { animation-delay: 0.08s; }
+    .d2 { animation-delay: 0.16s; }
+    .d3 { animation-delay: 0.24s; }
+    .fade { opacity: 0; animation: fadeUp 0.55s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+    .f1 { animation-delay: 0.12s; }
+    .f2 { animation-delay: 0.22s; }
+    .f3 { animation-delay: 0.32s; }
+    .f4 { animation-delay: 0.42s; }
+    .f5 { animation-delay: 0.52s; }
+    .pulse { animation: goldPulse 3s ease-in-out infinite; }
+  </style>
+
+  <!-- Outer frame -->
+  <rect x="0.5" y="0.5" width="899" height="395" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+
+  <!-- Main Swiss Grid lines -->
+  <line x1="360" y1="0" x2="360" y2="300" stroke="#e5e7eb" stroke-width="1" class="line-v"/>
+  <line x1="630" y1="0" x2="630" y2="300" stroke="#e5e7eb" stroke-width="1" class="line-v d1"/>
+  <line x1="360" y1="150" x2="900" y2="150" stroke="#e5e7eb" stroke-width="1" class="line-h d1"/>
+
+  <!-- Bottom technical spec dividers -->
+  <line x1="0" y1="300" x2="900" y2="300" stroke="#e5e7eb" stroke-width="1" class="line-h d2"/>
+  <line x1="225" y1="300" x2="225" y2="396" stroke="#e5e7eb" stroke-width="1" class="line-v d2"/>
+  <line x1="450" y1="300" x2="450" y2="396" stroke="#e5e7eb" stroke-width="1" class="line-v d3"/>
+  <line x1="675" y1="300" x2="675" y2="396" stroke="#e5e7eb" stroke-width="1" class="line-v d3"/>
+
+  <!-- Left Identity Column -->
+  <g class="fade f1">
+    <rect x="40" y="34" width="10" height="10" rx="2" fill="#b0892b" class="pulse"/>
+    <text x="60" y="43" class="mono" font-size="12" letter-spacing="1.4" fill="#656d76">@DOURADOCTRL</text>
+
+    <text x="40" y="116" class="sans" font-size="40" font-weight="700" letter-spacing="-1.2" fill="#1f2328">Samuel</text>
+    <text x="40" y="160" class="sans" font-size="40" font-weight="700" letter-spacing="-1.2" fill="#1f2328">Dourado</text>
+
+    <text x="40" y="232" class="sans" font-size="14" fill="#656d76">Full-Stack · Automação</text>
+    <text x="40" y="254" class="sans" font-size="14" fill="#656d76">APIs · DevSecOps</text>
+    <text x="40" y="278" class="mono" font-size="12" fill="#8c959f">BR // <tspan id="year_badge">2026</tspan></text>
+  </g>
+
+  <!-- Cell 01: Total Commits -->
+  <g class="fade f2">
+    <text x="392" y="38" class="mono" font-size="12" fill="#8c959f">01</text>
+    <text id="commit_data" x="392" y="98" class="sans" font-size="38" font-weight="600" letter-spacing="-1.2" fill="#1f2328">11,266</text>
+    <text x="392" y="124" class="sans" font-size="13" fill="#656d76">Total Commits</text>
+  </g>
+
+  <!-- Cell 02: Current Year Commits -->
+  <g class="fade f3">
+    <text x="662" y="38" class="mono" font-size="12" fill="#b0892b">02</text>
+    <text id="commit_data_1year" x="662" y="98" class="sans" font-size="38" font-weight="600" letter-spacing="-1.2" fill="#b0892b">8,723</text>
+    <text x="662" y="124" class="sans" font-size="13" fill="#656d76">Commits in <tspan id="commit_year">2026</tspan></text>
+  </g>
+
+  <!-- Cell 03: Net Lines of Code -->
+  <g class="fade f3">
+    <text x="392" y="186" class="mono" font-size="12" fill="#8c959f">03</text>
+    <text id="loc_data" x="392" y="246" class="sans" font-size="34" font-weight="600" letter-spacing="-1" fill="#1f2328">2,408,978</text>
+    <text x="392" y="272" class="sans" font-size="13" fill="#656d76">Net Lines of Code</text>
+  </g>
+
+  <!-- Cell 04: Repositories -->
+  <g class="fade f4">
+    <text x="662" y="186" class="mono" font-size="12" fill="#8c959f">04</text>
+    <text id="repo_data" x="662" y="246" class="sans" font-size="38" font-weight="600" letter-spacing="-1.2" fill="#1f2328">36</text>
+    <text x="662" y="272" class="sans" font-size="13" fill="#656d76">Repositories · <tspan id="contrib_data">37</tspan> contrib.</text>
+  </g>
+
+  <!-- Bottom 4-column Technical Spec Strip -->
+  <g class="fade f5">
+    <text x="28" y="328" class="mono" font-size="12" letter-spacing="1.4" fill="#8c959f">BACK</text>
+    <text x="28" y="352" class="sans" font-size="13" font-weight="500" fill="#1f2328">PHP · Python · Java</text>
+    <text x="28" y="373" class="mono" font-size="12" fill="#656d76">Laravel · Django · Spring</text>
+
+    <text x="253" y="328" class="mono" font-size="12" letter-spacing="1.4" fill="#8c959f">FRONT</text>
+    <text x="253" y="352" class="sans" font-size="13" font-weight="500" fill="#1f2328">TypeScript · React</text>
+    <text x="253" y="373" class="mono" font-size="12" fill="#656d76">Next · Angular · Vue</text>
+
+    <text x="478" y="328" class="mono" font-size="12" letter-spacing="1.4" fill="#8c959f">DATA</text>
+    <text x="478" y="352" class="sans" font-size="13" font-weight="500" fill="#1f2328">PostgreSQL · MySQL</text>
+    <text x="478" y="373" class="mono" font-size="12" fill="#656d76">MongoDB</text>
+
+    <text x="703" y="328" class="mono" font-size="12" letter-spacing="1.4" fill="#8c959f">OPS</text>
+    <text x="703" y="352" class="sans" font-size="13" font-weight="500" fill="#1f2328">Linux · Docker · K8s</text>
+    <text x="703" y="373" class="mono" font-size="12" fill="#656d76">Nginx · Traefik · Caddy</text>
+  </g>
 </svg>
