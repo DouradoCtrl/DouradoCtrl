@@ -23,7 +23,7 @@ USER_NAME = os.environ['USER_NAME']
 BIRTH_DATE = "2004-06-27"
 FOCUS = "Full-Stack, Automação, APIs &amp; DevSecOps"
 EMAIL = "samueldourado.dev@proton.me"
-LINKEDIN = "samuel-gomes-dourado"
+LINKEDIN = "dourado-dev"
 INSTAGRAM = "@dourado.ti"
 # =================================
 

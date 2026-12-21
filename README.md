@@ -10,7 +10,7 @@
 <p align="center">
   <a href="https://sdourado.com.br">Portfolio</a>
   &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/samuel-gomes-dourado">LinkedIn</a>
+  <a href="https://www.linkedin.com/in/dourado-dev">LinkedIn</a>
   &nbsp;·&nbsp;
   <a href="https://instagram.com/dourado.ti">Instagram</a>
   &nbsp;·&nbsp;
