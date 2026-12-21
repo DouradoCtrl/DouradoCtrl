@@ -37,15 +37,15 @@
     .blink { animation: cursorBlink 1.05s step-end infinite; }
   </style>
 
-  <!-- Outer frame (sdourado.com.br light palette) -->
-  <rect x="0.5" y="0.5" width="899" height="363" rx="8" fill="#f8f7f4" stroke="#e2dfd7" stroke-width="1"/>
+  <!-- Outer frame (transparent background to blend with any GitHub light theme) -->
+  <rect x="0.5" y="0.5" width="899" height="363" rx="8" fill="none" stroke="#141413" stroke-opacity="0.14" stroke-width="1"/>
 
   <!-- Main Swiss Grid lines -->
-  <line x1="360" y1="0" x2="360" y2="304" stroke="#eceae3" stroke-width="1" class="line-v"/>
+  <line x1="360" y1="0" x2="360" y2="304" stroke="#141413" stroke-opacity="0.09" stroke-width="1" class="line-v"/>
   <line x1="630" y1="1" x2="630" y2="152" stroke="#b47b00" stroke-width="1" class="line-v d1"/>
-  <line x1="630" y1="152" x2="630" y2="304" stroke="#eceae3" stroke-width="1" class="line-v d1"/>
-  <line x1="360" y1="152" x2="900" y2="152" stroke="#eceae3" stroke-width="1" class="line-h d1"/>
-  <line x1="0" y1="304" x2="900" y2="304" stroke="#eceae3" stroke-width="1" class="line-h d2"/>
+  <line x1="630" y1="152" x2="630" y2="304" stroke="#141413" stroke-opacity="0.09" stroke-width="1" class="line-v d1"/>
+  <line x1="360" y1="152" x2="900" y2="152" stroke="#141413" stroke-opacity="0.09" stroke-width="1" class="line-h d1"/>
+  <line x1="0" y1="304" x2="900" y2="304" stroke="#141413" stroke-opacity="0.09" stroke-width="1" class="line-h d2"/>
 
   <!-- Left Identity Column -->
   <g class="fade f1">
