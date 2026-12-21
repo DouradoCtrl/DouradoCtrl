@@ -24,7 +24,7 @@ BIRTH_DATE = "2004-06-27"
 FOCUS = "Full-Stack, Automação, APIs &amp; DevSecOps"
 EMAIL = "samueldourado.dev@proton.me"
 LINKEDIN = "dourado-dev"
-INSTAGRAM = "@dourado.ti"
+INSTAGRAM = "@dourado_eg"
 # =================================
 
 # Calcula a idade automaticamente

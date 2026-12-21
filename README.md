@@ -12,7 +12,7 @@
   &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/dourado-dev">LinkedIn</a>
   &nbsp;·&nbsp;
-  <a href="https://instagram.com/dourado.ti">Instagram</a>
+  <a href="https://instagram.com/dourado_eg">Instagram</a>
   &nbsp;·&nbsp;
   <a href="mailto:samueldourado.dev@proton.me">Email</a>
 </p>
