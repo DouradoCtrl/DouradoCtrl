@@ -70,21 +70,21 @@
   <!-- Cell 01//: Total Commits -->
   <g class="fade f2">
     <text x="338" y="38" class="mono" font-size="13" letter-spacing="1" fill="#787772">01//</text>
-    <text id="commit_data" x="338" y="98" class="sans" font-size="40" font-weight="700" letter-spacing="-1.2" fill="#141413">11,266</text>
+    <text id="commit_data" x="338" y="98" class="sans" font-size="40" font-weight="700" letter-spacing="-1.2" fill="#141413">11,446</text>
     <text x="338" y="128" class="sans" font-size="15" fill="#52524e">Total Commits</text>
   </g>
 
   <!-- Cell 02//: Current Year Commits -->
   <g class="fade f3">
     <text x="572" y="38" class="mono" font-size="13" letter-spacing="1" fill="#b47b00">02//</text>
-    <text id="commit_data_1year" x="572" y="98" class="sans" font-size="40" font-weight="700" letter-spacing="-1.2" fill="#b47b00">8,723</text>
+    <text id="commit_data_1year" x="572" y="98" class="sans" font-size="40" font-weight="700" letter-spacing="-1.2" fill="#b47b00">8,903</text>
     <text x="572" y="128" class="sans" font-size="15" fill="#52524e">Commits in <tspan id="commit_year">2026</tspan></text>
   </g>
 
   <!-- Cell 03//: Net Lines of Code -->
   <g class="fade f3">
     <text x="338" y="190" class="mono" font-size="13" letter-spacing="1" fill="#787772">03//</text>
-    <text id="loc_data" x="338" y="250" class="sans" font-size="35" font-weight="700" letter-spacing="-1" fill="#141413">2,408,978</text>
+    <text id="loc_data" x="338" y="250" class="sans" font-size="35" font-weight="700" letter-spacing="-1" fill="#141413">2,409,345</text>
     <text x="338" y="280" class="sans" font-size="15" fill="#52524e">Net Lines of Code</text>
   </g>
 
