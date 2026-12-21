@@ -37,8 +37,8 @@
     .blink { animation: cursorBlink 1.05s step-end infinite; }
   </style>
 
-  <!-- Outer frame (transparent background to blend with any GitHub dark theme) -->
-  <rect x="0.5" y="0.5" width="899" height="363" rx="8" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1"/>
+  <!-- Outer frame (subtle translucent tint to elevate card on any GitHub dark theme) -->
+  <rect x="0.5" y="0.5" width="899" height="363" rx="8" fill="#000000" fill-opacity="0.28" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1"/>
 
   <!-- Main Swiss Grid lines -->
   <line x1="360" y1="0" x2="360" y2="304" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1" class="line-v"/>
@@ -54,7 +54,7 @@
 
     <text x="40" y="120" class="sans" font-size="50" font-weight="800" letter-spacing="-1.8" fill="#ffffff">SAMUEL</text>
     <text x="40" y="172" class="sans" font-size="50" font-weight="800" letter-spacing="-1.8" fill="none" stroke="#ffffff" stroke-width="1.6">DOURADO</text>
-    <rect x="256" y="132" width="4" height="41" rx="1" fill="#f5c518" class="blink"/>
+    <rect x="250" y="132" width="4" height="41" rx="1" fill="#f5c518" class="blink"/>
 
     <text x="40" y="236" class="sans" font-size="14" fill="#a3a3a3">Full-Stack · Automação</text>
     <text x="40" y="258" class="sans" font-size="14" fill="#a3a3a3">APIs · DevSecOps</text>
