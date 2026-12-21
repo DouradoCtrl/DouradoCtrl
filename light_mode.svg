@@ -62,7 +62,7 @@
 
     <text x="40" y="116" class="sans" font-size="38" font-weight="800" letter-spacing="-1.2" fill="#141413">SAMUEL</text>
     <text x="40" y="158" class="sans" font-size="38" font-weight="800" letter-spacing="-1.2" fill="none" stroke="#141413" stroke-width="1.4">DOURADO</text>
-    <rect x="246" y="129" width="3.5" height="31" rx="1" fill="#b47b00" class="blink"/>
+    <rect x="208" y="129" width="3.5" height="31" rx="1" fill="#b47b00" class="blink"/>
 
     <text x="40" y="232" class="sans" font-size="14" fill="#52524e">Full-Stack · Automação</text>
     <text x="40" y="254" class="sans" font-size="14" fill="#52524e">APIs · DevSecOps</text>

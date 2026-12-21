@@ -1,8 +1,8 @@
 <p align="center">
   <a href="https://sdourado.com.br">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg?v=2">
-      <img alt="DouradoCtrl's GitHub Profile" src="light_mode.svg?v=2">
+      <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg?v=3">
+      <img alt="DouradoCtrl's GitHub Profile" src="light_mode.svg?v=3">
     </picture>
   </a>
 </p>
