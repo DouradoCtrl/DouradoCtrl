@@ -64,7 +64,7 @@
 
     <text x="28" y="232" class="sans" font-size="15.5" fill="#52524e">Full-Stack · Automação</text>
     <text x="28" y="256" class="sans" font-size="15.5" fill="#52524e">APIs · DevSecOps</text>
-    <text x="28" y="282" class="mono" font-size="13" fill="#787772">BR // <tspan id="year_badge">2026</tspan></text>
+    <text x="28" y="282" class="mono" font-size="13" fill="#787772">BR // <tspan id="year_badge">2027</tspan></text>
   </g>
 
   <!-- Cell 01//: Total Commits -->
@@ -77,8 +77,8 @@
   <!-- Cell 02//: Current Year Commits -->
   <g class="fade f3">
     <text x="572" y="38" class="mono" font-size="13" letter-spacing="1" fill="#b47b00">02//</text>
-    <text id="commit_data_1year" x="572" y="98" class="sans" font-size="40" font-weight="700" letter-spacing="-1.2" fill="#b47b00">9,447</text>
-    <text x="572" y="128" class="sans" font-size="15" fill="#52524e">Commits in <tspan id="commit_year">2026</tspan></text>
+    <text id="commit_data_1year" x="572" y="98" class="sans" font-size="40" font-weight="700" letter-spacing="-1.2" fill="#b47b00">0</text>
+    <text x="572" y="128" class="sans" font-size="15" fill="#52524e">Commits in <tspan id="commit_year">2027</tspan></text>
   </g>
 
   <!-- Cell 03//: Net Lines of Code -->
